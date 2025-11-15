@@ -1,0 +1,5 @@
+{
+  "/ai-meal-planner/page": "app/ai-meal-planner/page.js",
+  "/api/meal-plan-v2/route": "app/api/meal-plan-v2/route.js",
+  "/page": "app/page.js"
+}
