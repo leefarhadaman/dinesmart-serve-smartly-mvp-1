@@ -53,7 +53,7 @@
 
 ## 🚀 How to Use
 
-1. Visit: `http://localhost:3000/ai-meal-planner`
+1. Visit: `http://localhost:3000`
 
 2. **Select Meal Types** (e.g., Lunch, Dinner)
 
